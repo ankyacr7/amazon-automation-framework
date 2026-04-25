@@ -1,0 +1,23 @@
+
+/target/
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+
+# Maven build output
+target/
+
+# TestNG reports
+test-output/
+ExtentReport.html
+
+# Logs
+*.log
+
+# OS specific files
+Thumbs.db
+*.DS_Store
+
+# Screenshots (optional, जर GitHub वर नको असतील तर)
+src/test/resources/Screenshots/
